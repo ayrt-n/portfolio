@@ -7,6 +7,7 @@ import Link from './Link';
 import Project from './portfolio/Project';
 import ProjectText from './portfolio/ProjectText';
 import ProjectPreview from './portfolio/ProjectPreview';
+import codenamesPrev from '../assets/images/portfolio/codenames-agents-1.png';
 import chessAiPrev from '../assets/images/portfolio/chess-ai-1.png';
 import invesdditPrev from '../assets/images/portfolio/invesddit-1.png';
 import taasskkrrPrev from '../assets/images/portfolio/taasskkrr-1.png';
@@ -33,6 +34,7 @@ function Portfolio() {
             description="An LLM multi-agent system that plays Codenames end-to-end on the real live site, against each other or alongside humans. Each seat runs as an independent agent with its own browser, reading the board from the page and clicking to play just as a human would."
             githubLink="https://github.com/ayrt-n/codenames-agents"
           />
+          <ProjectPreview src={codenamesPrev} alt="screenshot of AI agents playing a game of Codenames" />
         </Project>
       </Section>
 
