@@ -1,18 +1,20 @@
 {
   "files": {
     "main.css": "/static/css/main.e914a768.css",
-    "main.js": "/static/js/main.0992a3c9.js",
+    "main.js": "/static/js/main.9a8511e1.js",
     "static/media/sudoku-solver-1.png": "/static/media/sudoku-solver-1.07554a542bf294da5962.png",
+    "static/media/codenames-agents-1.png": "/static/media/codenames-agents-1.b8b8ca3dc33ec728aa9c.png",
     "static/media/Menlo-Regular.ttf": "/static/media/Menlo-Regular.92e41f43900c256f2286.ttf",
+    "static/media/chess-ai-1.png": "/static/media/chess-ai-1.4b9d847f0c53afb68539.png",
     "static/media/SF-Pro-Display-Medium.otf": "/static/media/SF-Pro-Display-Medium.b85d841dacb040b84951.otf",
     "static/media/SF-Pro-Display-Bold.otf": "/static/media/SF-Pro-Display-Bold.b1f4d2c69fa808ebca12.otf",
     "static/media/SF-Pro-Display-Regular.otf": "/static/media/SF-Pro-Display-Regular.d1f5e6e16dd4f75c3950.otf",
     "static/media/invesddit-1.png": "/static/media/invesddit-1.cdd805cc6aaa62cf6361.png",
     "static/media/chess-1.png": "/static/media/chess-1.e37639ef56a2136674f5.png",
-    "static/media/Ayrton_Parkinson_CV.pdf": "/static/media/Ayrton_Parkinson_CV.a02fb22b6cfabf4dbbfc.pdf",
     "static/media/inventory-tracker-1.png": "/static/media/inventory-tracker-1.af381947a4fec9fbdf2b.png",
     "static/media/taasskkrr-1.png": "/static/media/taasskkrr-1.13abc1354be85642ce06.png",
     "static/media/ap_code_icon.png": "/static/media/ap_code_icon.d43d9742b9826c5785c6.png",
+    "static/media/Ayrton_Parkinson_CV.pdf": "/static/media/Ayrton_Parkinson_CV.e2d7badb96c4a2cd3322.pdf",
     "static/media/info.svg": "/static/media/info.fb8a230a04dd8202421fc9f7c026c22b.svg",
     "index.html": "/index.html",
     "static/media/git_ignore.svg": "/static/media/git_ignore.d3a3709c640a9036460f430b1c897182.svg",
@@ -23,10 +25,10 @@
     "static/media/html.svg": "/static/media/html.ca9e8e7227121ff3a58d1b811296b5e6.svg",
     "static/media/favicon.svg": "/static/media/favicon.abebd897f6513296f41cea46eeae1877.svg",
     "main.e914a768.css.map": "/static/css/main.e914a768.css.map",
-    "main.0992a3c9.js.map": "/static/js/main.0992a3c9.js.map"
+    "main.9a8511e1.js.map": "/static/js/main.9a8511e1.js.map"
   },
   "entrypoints": [
     "static/css/main.e914a768.css",
-    "static/js/main.0992a3c9.js"
+    "static/js/main.9a8511e1.js"
   ]
 }
