@@ -28,12 +28,23 @@ function Portfolio() {
       <Section>
         <Project>
           <ProjectText
+            title="Multi-Agent Codenames Engine"
+            technologies="Python, LangGraph"
+            description="An LLM multi-agent system that plays Codenames end-to-end on the real live site, against each other or alongside humans. Each seat runs as an independent agent with its own browser, reading the board from the page and clicking to play just as a human would."
+            githubLink="https://github.com/ayrt-n/codenames-agents"
+          />
+        </Project>
+      </Section>
+
+      <Section>
+        <Project>
+          <ProjectText
             title="AI-Powered Chess Game Analysis Tool"
             technologies="Java, Spring Boot, TypeScript, React, Python"
             description="A chess game analysis application that evaluates your games move-by-move using Stockfish and generates AI-powered feedback — similar to the game review features on Chess.com or Lichess."
             githubLink="https://github.com/ayrt-n/chess-review"
           />
-          <ProjectPreview src={chessAiPrev} alt="screenshot of sudoku solver" />
+          <ProjectPreview src={chessAiPrev} alt="screenshot of chess game analysis with AI-generated move feedback" />
         </Project>
       </Section>
 
